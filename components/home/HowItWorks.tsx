@@ -39,7 +39,7 @@ export default function HowItWorks() {
 
         <Link
           href="/ecosystem"
-          className="inline-flex items-center gap-2 mt-8 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
+          className="inline-flex items-center gap-2 mt-6 py-3 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
         >
           <span>See how it works in detail</span>
           <ArrowRight className="w-4 h-4" />

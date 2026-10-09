@@ -45,7 +45,7 @@ export default function WhoItsFor() {
               <p className="text-sm text-slate-300 leading-relaxed font-light mt-2 flex-grow">{a.desc}</p>
               <Link
                 href={a.href}
-                className="inline-flex items-center gap-2 mt-6 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
+                className="inline-flex items-center gap-2 mt-4 py-3 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
               >
                 <span>{a.cta}</span>
                 <ArrowRight className="w-4 h-4" />

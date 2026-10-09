@@ -86,3 +86,12 @@
 ::-webkit-scrollbar-thumb:hover {
   background: #00D084;
 }
+
+/* Phones: keep small labels readable (nothing under 12px) */
+@media (max-width: 640px) {
+  .text-\[9px\],
+  .text-\[10px\],
+  .text-\[11px\] {
+    font-size: 12px;
+  }
+}

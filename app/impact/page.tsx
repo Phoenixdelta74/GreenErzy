@@ -52,7 +52,7 @@ export default function ImpactPage() {
               <TrendingUp className="w-6 h-6 text-emerald-400" />
             </div>
             <h2 className="font-display font-bold text-2xl text-white">For the economy</h2>
-            <ul className="space-y-2.5 text-xs text-slate-300 leading-relaxed font-light">
+            <ul className="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light">
               <li className="flex items-start gap-2">
                 <span className="text-emerald-400 font-bold">&bull;</span>
                 <span>New services such as trade-ins, warranties and certified second-hand devices.</span>
@@ -79,7 +79,7 @@ export default function ImpactPage() {
               <Leaf className="w-6 h-6 text-teal-400" />
             </div>
             <h2 className="font-display font-bold text-2xl text-white">For the environment</h2>
-            <ul className="space-y-2.5 text-xs text-slate-300 leading-relaxed font-light">
+            <ul className="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light">
               <li className="flex items-start gap-2">
                 <span className="text-teal-400 font-bold">&bull;</span>
                 <span>Old devices are handled safely, not dumped.</span>
@@ -106,7 +106,7 @@ export default function ImpactPage() {
               <Users className="w-6 h-6 text-cyan-400" />
             </div>
             <h2 className="font-display font-bold text-2xl text-white">For people</h2>
-            <ul className="space-y-2.5 text-xs text-slate-300 leading-relaxed font-light">
+            <ul className="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light">
               <li className="flex items-start gap-2">
                 <span className="text-cyan-400 font-bold">&bull;</span>
                 <span>Safer, fairer work for repair technicians and scrap collectors.</span>
@@ -129,7 +129,7 @@ export default function ImpactPage() {
               <ShieldCheck className="w-6 h-6 text-emerald-400" />
             </div>
             <h2 className="font-display font-bold text-2xl text-white">For trust and transparency</h2>
-            <ul className="space-y-2.5 text-xs text-slate-300 leading-relaxed font-light">
+            <ul className="space-y-2.5 text-sm text-slate-300 leading-relaxed font-light">
               <li className="flex items-start gap-2">
                 <span className="text-emerald-400 font-bold">&bull;</span>
                 <span>Clear records of where each device went, so fake recycling certificates are harder to pass off.</span>
