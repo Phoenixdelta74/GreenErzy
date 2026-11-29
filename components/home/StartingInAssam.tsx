@@ -59,7 +59,7 @@ export default function StartingInAssam() {
 
         <Link
           href="/impact"
-          className="inline-flex items-center gap-2 mt-8 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
+          className="inline-flex items-center gap-2 mt-6 py-3 text-sm font-semibold text-emerald-300 hover:text-emerald-200"
         >
           <span>See the impact we are working towards</span>
           <ArrowRight className="w-4 h-4" />

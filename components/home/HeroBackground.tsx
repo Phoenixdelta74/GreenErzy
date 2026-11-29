@@ -29,6 +29,8 @@ export default function HeroBackground() {
     if (!ctx) return;
 
     const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    // Phones get fewer particles and no glow, to save battery and keep scrolling smooth.
+    const small = window.innerWidth < 1024;
     let width = 0;
     let height = 0;
     let dpr = 1;
@@ -36,7 +38,7 @@ export default function HeroBackground() {
     let visible = true;
     let rotation = 0;
 
-    const particles: Particle[] = Array.from({ length: 220 }, () => ({
+    const particles: Particle[] = Array.from({ length: small ? 90 : 220 }, () => ({
       angle: Math.random() * Math.PI * 2,
       speed: 0.0008 + Math.random() * 0.0016,
       ring: Math.random(),
@@ -89,7 +91,7 @@ export default function HeroBackground() {
         const glow = 0.35 + 0.35 * Math.sin(p.angle * 3);
 
         // Short tail behind each particle so the direction of travel reads.
-        for (let t = 3; t >= 1; t--) {
+        for (let t = small ? 0 : 3; t >= 1; t--) {
           const ta = a - p.speed * t * 6;
           ctx.beginPath();
           ctx.fillStyle = `rgba(${p.color}, ${(0.12 + glow * 0.2) / t})`;
@@ -98,7 +100,7 @@ export default function HeroBackground() {
         }
         ctx.beginPath();
         ctx.shadowColor = `rgba(${p.color}, 0.9)`;
-        ctx.shadowBlur = 8;
+        ctx.shadowBlur = small ? 0 : 8;
         ctx.fillStyle = `rgba(${p.color}, ${0.45 + glow * 0.5})`;
         ctx.arc(x, y, p.size, 0, Math.PI * 2);
         ctx.fill();
